@@ -10,14 +10,14 @@ Welcome to the **RecipeFinder-App** wiki! This guide will help you understand th
 
 ## Table of Contents
 
-1. [[Overview](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#overview)](#overview)
-2. [[Getting Started](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#getting-started)](#getting-started)
-3. [[Features](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#features)](#features)
-4. [[Technologies Used](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#technologies-used)](#technologies-used)
-5. [[App Architecture](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#app-architecture)](#app-architecture)
-6. [[How to Contribute](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#how-to-contribute)](#how-to-contribute)
-7. [[License](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#license)](#license)
-8. [[Contact](https://chatgpt.com/c/6788e697-9c64-8006-b82d-d2cbafee24ed#contact)](#contact)
+1. [Overview]
+2. [Getting Started]
+3. [Features]
+4. [Technologies Used]
+5. [App Architecture]
+6. [How to Contribute]
+7. [License]
+8. [Contact]
 
 ---
 
